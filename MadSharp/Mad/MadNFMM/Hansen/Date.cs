@@ -1,19 +1,8 @@
 ﻿using System;
 
-namespace Cum
+namespace MadSharp.Mad.MadNFMM.Hansen;
+
+public class Date
 {
-    public class Date
-    {
-        private readonly long _time;
-
-        public Date()
-        {
-            _time = DateTime.Now.Ticks / TimeSpan.TicksPerMillisecond;
-        }
-
-        public long GetTime()
-        {
-            return _time;
-        }
-    }
+    public long Time { get; } = DateTime.Now.Ticks / TimeSpan.TicksPerMillisecond;
 }

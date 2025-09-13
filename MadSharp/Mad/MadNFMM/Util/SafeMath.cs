@@ -1,11 +1,9 @@
-﻿using System;
-using System.Runtime.CompilerServices;
+﻿using System.Runtime.CompilerServices;
 
-namespace MiscUtil
+namespace MadSharp.Mad.MadNFMM.Util;
+
+public static class SafeMath
 {
-    public static class SafeMath
-    {
-        [MethodImpl(MethodImplOptions.AggressiveInlining)]
-        public static int Abs(int value) => value >= 0 ? value : (value == int.MinValue ? int.MaxValue : -value);
-    }
+    [MethodImpl(MethodImplOptions.AggressiveInlining)]
+    public static int Abs(int value) => value >= 0 ? value : (value == int.MinValue ? int.MaxValue : -value);
 }

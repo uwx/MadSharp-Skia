@@ -1,325 +1,324 @@
-using boolean = System.Boolean;
+using MadSharp.Mad.MadNFMM.Hansen;
 
-namespace Cum
+namespace MadSharp.Mad.MadNFMM;
+
+public class Smenu
 {
-    public class Smenu
+    public bool Alphad = false;
+    public bool Carsel = false;
+    public int[] Iroom;
+
+    public int Kmoused = 0;
+    int _maxl = 0;
+    public int No = 0;
+    public bool Open = false;
+    public string[] Opts;
+    public bool Rooms = false;
+    public int Sel = 0;
+    public bool Show = false;
+    public string[] Sopts;
+
+    public int W;
+
+    public int GetScreenSize()
     {
-        public bool Alphad = false;
-        public bool Carsel = false;
-        public int[] Iroom;
+        return 250;
+    }
 
-        public int Kmoused = 0;
-        int _maxl = 0;
-        public int No = 0;
-        public bool Open = false;
-        public string[] Opts;
-        public bool Rooms = false;
-        public int Sel = 0;
-        public bool Show = false;
-        public string[] Sopts;
+    /**
+     * Instantiates a new smenu.
+     *
+     * @param i the i
+     */
+    public Smenu(int i)
+    {
+        Opts = new string[i];
+        Sopts = new string[i];
+    }
 
-        public int W;
+    /**
+     * Adds the.
+     *
+     * @param graphics2d the graphics2d
+     * @param astring     the astring
+     */
+    public void Add(string astring)
+    {
+    }
 
-        public int GetScreenSize()
-        {
-            return 250;
-        }
+    /**
+     * Addstg.
+     *
+     * @param astring the astring
+     */
+    public void Addstg(string astring)
+    {
+    }
 
-        /**
-         * Instantiates a new smenu.
-         *
-         * @param i the i
-         */
-        public Smenu(int i)
-        {
-            Opts = new string[i];
-            Sopts = new string[i];
-        }
+    /**
+     * Addw.
+     *
+     * @param astring  the astring
+     * @param string0 the string0
+     */
+    public void Addw(string astring, string string0)
+    {
+    }
 
-        /**
-         * Adds the.
-         *
-         * @param graphics2d the graphics2d
-         * @param astring     the astring
-         */
-        public void Add(string astring)
-        {
-        }
+    /**
+     * Disable.
+     */
+    public void Disable()
+    {
+    }
 
-        /**
-         * Addstg.
-         *
-         * @param astring the astring
-         */
-        public void Addstg(string astring)
-        {
-        }
+    /**
+     * Draw.
+     *
+     * @param graphics2d the graphics2d
+     * @param _mousex    the i
+     * @param _mousey    the i4
+     * @param abool       the abool
+     * @param i5         the i5
+     * @param bool6      the bool6
+     * @return true, if successful
+     */
+    public bool Draw(int mousex, int
+        mousey, bool abool, int i5, bool bool6)
+    {
+        return false;
+    }
 
-        /**
-         * Addw.
-         *
-         * @param astring  the astring
-         * @param string0 the string0
-         */
-        public void Addw(string astring, string string0)
-        {
-        }
+    /**
+     * Enable.
+     */
+    public void Enable()
+    {
+    }
 
-        /**
-         * Disable.
-         */
-        public void Disable()
-        {
-        }
+    /**
+     * Gets the background.
+     *
+     * @return the background
+     */
+    public Color GetBackground()
+    {
+        return new Color(0, 0, 0);
+    }
 
-        /**
-         * Draw.
-         *
-         * @param graphics2d the graphics2d
-         * @param _mousex    the i
-         * @param _mousey    the i4
-         * @param abool       the abool
-         * @param i5         the i5
-         * @param bool6      the bool6
-         * @return true, if successful
-         */
-        public bool Draw(int mousex, int
-            mousey, bool abool, int i5, bool bool6)
-        {
-            return false;
-        }
+    /**
+     * Gets the foreground.
+     *
+     * @return the foreground
+     */
+    public Color GetForeground()
+    {
+        return new Color(0, 0, 0);
+    }
 
-        /**
-         * Enable.
-         */
-        public void Enable()
-        {
-        }
+    /**
+     * Gets the item.
+     *
+     * @param i the i
+     * @return the item
+     */
+    public string GetItem(int i)
+    {
+        return "";
+    }
 
-        /**
-         * Gets the background.
-         *
-         * @return the background
-         */
-        public Color GetBackground()
-        {
-            return new Color(0, 0, 0);
-        }
+    public int GetIndex(string astring)
+    {
+        return -1;
+    }
 
-        /**
-         * Gets the foreground.
-         *
-         * @return the foreground
-         */
-        public Color GetForeground()
-        {
-            return new Color(0, 0, 0);
-        }
+    /**
+     * Gets the item count.
+     *
+     * @return the item count
+     */
+    public int GetItemCount()
+    {
+        return No;
+    }
 
-        /**
-         * Gets the item.
-         *
-         * @param i the i
-         * @return the item
-         */
-        public string GetItem(int i)
-        {
-            return "";
-        }
+    /**
+     * Gets the selected index.
+     *
+     * @return the selected index
+     */
+    public int GetSelectedIndex()
+    {
+        return Sel;
+    }
 
-        public int GetIndex(string astring)
-        {
-            return -1;
-        }
+    /**
+     * Gets the selected item.
+     *
+     * @return the selected item
+     */
+    public string GetSelectedItem()
+    {
+        return Opts[Sel];
+    }
 
-        /**
-         * Gets the item count.
-         *
-         * @return the item count
-         */
-        public int GetItemCount()
-        {
-            return No;
-        }
+    /**
+     * Gets the width.
+     *
+     * @return the width
+     */
+    public int GetWidth()
+    {
+        return W;
+    }
 
-        /**
-         * Gets the selected index.
-         *
-         * @return the selected index
-         */
-        public int GetSelectedIndex()
-        {
-            return Sel;
-        }
+    /**
+     * Checks for focus.
+     *
+     * @return true, if successful
+     */
+    public bool HasFocus()
+    {
+        return false;
+    }
 
-        /**
-         * Gets the selected item.
-         *
-         * @return the selected item
-         */
-        public string GetSelectedItem()
-        {
-            return Opts[Sel];
-        }
+    /**
+     * Use {@link #setVisible(boolean)} instead.
+     *
+     * @see #setVisible(boolean)
+     */
+    public void Hide()
+    {
+    }
 
-        /**
-         * Gets the width.
-         *
-         * @return the width
-         */
-        public int GetWidth()
-        {
-            return W;
-        }
+    /**
+     * Checks if ais enabled.
+     *
+     * @return true, if ais enabled
+     */
+    public bool IsEnabled()
+    {
+        return true;
+    }
 
-        /**
-         * Checks for focus.
-         *
-         * @return true, if successful
-         */
-        public bool HasFocus()
-        {
-            return false;
-        }
+    /**
+     * Checks if ais showing.
+     *
+     * @return true, if ais showing
+     */
+    public bool IsShowing()
+    {
+        return true;
+    }
 
-        /**
-         * Use {@link #setVisible(boolean)} instead.
-         *
-         * @see #setVisible(boolean)
-         */
-        public void Hide()
-        {
-        }
+    /**
+     * Move.
+     *
+     * @param i  the i
+     * @param i3 the i3
+     */
+    public void Move(int i, int i3)
+    {
+    }
 
-        /**
-         * Checks if ais enabled.
-         *
-         * @return true, if ais enabled
-         */
-        public bool IsEnabled()
-        {
-            return true;
-        }
+    /**
+     * Removes the.
+     *
+     * @param astring the astring
+     */
+    public void Remove(string astring)
+    {
+    }
 
-        /**
-         * Checks if ais showing.
-         *
-         * @return true, if ais showing
-         */
-        public bool IsShowing()
-        {
-            return true;
-        }
+    /**
+     * Removes the all.
+     */
+    public void RemoveAll()
+    {
+    }
 
-        /**
-         * Move.
-         *
-         * @param i  the i
-         * @param i3 the i3
-         */
-        public void Move(int i, int i3)
-        {
-        }
+    /**
+     * Select.
+     *
+     * @param i the i
+     */
+    public void Select(int i)
+    {
+    }
 
-        /**
-         * Removes the.
-         *
-         * @param astring the astring
-         */
-        public void Remove(string astring)
-        {
-        }
+    /**
+     * Select.
+     *
+     * @param astring the astring
+     */
+    public void Select(string astring)
+    {
+    }
 
-        /**
-         * Removes the all.
-         */
-        public void RemoveAll()
-        {
-        }
+    /**
+     * Sets the background.
+     *
+     * @param color the new background
+     */
+    public void SetBackground(Color color)
+    {
+    }
 
-        /**
-         * Select.
-         *
-         * @param i the i
-         */
-        public void Select(int i)
-        {
-        }
+    /**
+     * Sets the font.
+     */
+    public void SetFont()
+    {
+        // font = font;
+    }
 
-        /**
-         * Select.
-         *
-         * @param astring the astring
-         */
-        public void Select(string astring)
-        {
-        }
+    /**
+     * Sets the foreground.
+     *
+     * @param color the new foreground
+     */
+    public void SetForeground(Color color)
+    {
+    }
 
-        /**
-         * Sets the background.
-         *
-         * @param color the new background
-         */
-        public void SetBackground(Color color)
-        {
-        }
+    /**
+     * Sets the size.
+     *
+     * @param i  the i
+     * @param i2 the i2
+     */
+    public void SetSize(int i, int i2)
+    {
+    }
 
-        /**
-         * Sets the font.
-         */
-        public void SetFont()
-        {
-            // font = font;
-        }
+    public void SetSize(int i)
+    {
+        W = i;
+        // XXX h = i2;
+    }
 
-        /**
-         * Sets the foreground.
-         *
-         * @param color the new foreground
-         */
-        public void SetForeground(Color color)
-        {
-        }
+    /**
+     * Sets the visible.
+     *
+     * @param v the new visible
+     */
+    public void SetVisible(bool v)
+    {
+    }
 
-        /**
-         * Sets the size.
-         *
-         * @param i  the i
-         * @param i2 the i2
-         */
-        public void SetSize(int i, int i2)
-        {
-        }
+    /**
+     * Use setVisible instead.
+     */
+    public void Showf()
+    {
+    }
 
-        public void SetSize(int i)
-        {
-            W = i;
-            // XXX h = i2;
-        }
-
-        /**
-         * Sets the visible.
-         *
-         * @param v the new visible
-         */
-        public void SetVisible(bool v)
-        {
-        }
-
-        /**
-         * Use setVisible instead.
-         */
-        public void Showf()
-        {
-        }
-
-        /**
-         * Sets the enabled.
-         *
-         * @param b the new enabled
-         */
-        public void SetEnabled(bool b)
-        {
-        }
+    /**
+     * Sets the enabled.
+     *
+     * @param b the new enabled
+     */
+    public void SetEnabled(bool b)
+    {
     }
 }

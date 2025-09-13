@@ -1,6 +1,5 @@
-namespace Cum
+namespace MadSharp.Mad.MadNFMM;
+
+class MouseHandler
 {
-    class MouseHandler
-    {
-    }
 }

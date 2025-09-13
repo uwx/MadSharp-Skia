@@ -1,11 +1,10 @@
-﻿namespace Cum
+﻿namespace MadSharp.Mad.MadNFMM.Hansen;
+
+internal class TrackZipLoader
 {
-    internal class TrackZipLoader
+    public static IRadicalMusic LoadLegacy(int i, string astring, int i52)
     {
-        public static RadicalMusic LoadLegacy(int i, string astring, int i52)
-        {
 //            throw new NotImplementedException();
-            return new RadicalMusic(new File("music/stage" + i + ".zip"));
-        }
+        return IBackend.Backend.LoadMusic(new File("music/stage" + i + ".zip"));
     }
 }

@@ -1,16 +1,8 @@
-﻿namespace Cum
-{
-    public struct Font
-    {
-        internal string FontName;
-        private int _flags;
-        internal int Size;
+﻿namespace MadSharp.Mad.MadNFMM.Hansen;
 
-        public Font(string fontName, int flags, int size)
-        {
-            FontName = fontName;
-            _flags = flags;
-            Size = size;
-        }
-    }
+public readonly record struct Font(string FontName, int Flags, int Size)
+{
+    public const int PLAIN = 0;
+    public const int BOLD = 1;
+    public const int ITALIC = 2;
 }

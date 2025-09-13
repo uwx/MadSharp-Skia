@@ -1,12 +1,16 @@
-﻿using MiscUtil;
+﻿using MadSharp.Mad.MadNFMM.Util;
 
-namespace Cum
+namespace MadSharp.Mad.MadNFMM.Hansen;
+
+public class HansenRandom
 {
-    public class HansenRandom
+    public static double Double()
     {
-        public static double Double()
-        {
-            return StaticRandom.NextDouble();
-        }
+        return System.Random.Shared.NextDouble();
+    }
+
+    public static bool Boolean()
+    {
+        return System.Random.Shared.Next(0, 2) == 0;
     }
 }

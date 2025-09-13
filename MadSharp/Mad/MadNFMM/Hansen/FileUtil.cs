@@ -1,20 +1,19 @@
 ﻿using System;
 using System.IO;
 
-namespace Cum
+namespace MadSharp.Mad.MadNFMM.Hansen;
+
+internal class FileUtil
 {
-    internal class FileUtil
+    public static void LoadFiles(string folder, string[] fileNames, Action<byte[], int> action)
     {
-        public static void LoadFiles(string folder, string[] fileNames, Action<byte[], int> p3)
+        fileNames = fileNames.CloneArray();
+        foreach (var file in Directory.GetFiles(folder))
         {
-            fileNames = fileNames.CloneArray();
-            foreach (var file in Directory.GetFiles(folder))
+            var a = fileNames.IndexOf(Path.GetFileNameWithoutExtension(file));
+            if (a != -1)
             {
-                var a = fileNames.IndexOf(Path.GetFileNameWithoutExtension(file));
-                if (a != -1)
-                {
-                    p3.Invoke(System.IO.File.ReadAllBytes(file), a);
-                }
+                action(System.IO.File.ReadAllBytes(file), a);
             }
         }
     }
